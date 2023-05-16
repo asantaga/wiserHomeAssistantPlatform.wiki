@@ -29,16 +29,16 @@ This method is best used when you want to play with the "latest and greatest" fr
 
 Once you have installed the integration and restarted Home Assistant, your hub should be automatically discovered.  In this case, select the configure option from the discovered device.
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/93767eb3-e7f4-4fd9-8dbc-62e417f7f7f0)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/35868325-3c18-4900-a6eb-e85218aa3611)
 
 
 If your hub is not automatically discovered, then select to add a new integration and find Drayton Wiser Integration for Home Assistant
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/cba142d0-8dfb-4199-ad87-a73ee3ae4dc9)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/c25f2b17-801e-4a86-b501-92b964315acc)
 
 You will then be presented with the setup screen below
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/6ba1c7e1-d728-4fdf-8a99-81d4de1c0a47)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/76c8152f-3054-4d73-9274-c7074aed2e3f)
 
 
 In the case of a discovered device, the IP address of your Wiser Hub will be prepopulated.  If adding via Add Integration, you will need to supply this.
