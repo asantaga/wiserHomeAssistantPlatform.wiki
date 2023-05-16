@@ -1,10 +1,10 @@
 Select the configure link from the integrations page.  This will then show the config screen - now configure it appropriately.
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3c215b26-0a0c-4f9e-9bfa-fbccafafb95d)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/2088252e-922b-4676-bbcd-f1a34600db84)
 
 ### Main Parameters
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/e19f8d80-a419-4c68-a0b4-f84dea373b75)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3e4754e3-1c33-453e-b92f-dca41707b4bf)
 
 
 `IP Address` here you can change the IP address or use a hostname of the hub connection.
@@ -31,7 +31,7 @@ Select the configure link from the integrations page.  This will then show the c
 
 ### Automation Parameters
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/f209d33e-efe0-4c3f-a22f-18387e17cec0)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/d408ff73-a901-417e-b8fe-8a780a7fc803)
 
 
 `Passive Mode` is to enable the inbuilt automation to mimic a passive TRV.  See passive mode page for further detail
