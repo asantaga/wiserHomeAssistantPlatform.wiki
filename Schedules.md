@@ -1,5 +1,3 @@
-## Managing Schedules with Home Assistant
-
 This integration has a number of ways to manage schedules for your Wiser Hub.
 - Using services to get, set, copy and assign schedules in scripts, automations or the developer tools
 - Using the Schedule Card to manage schedules in a GUI environment.
