@@ -26,9 +26,7 @@ We hope you enjoy it and find it useful in managing your Wiser environment via H
 
 A common problem with the Wiser system is signal reception issues of your devices and help with the best placement for Smartplugs to act as signal repeaters in larger houses.  As such, we came up with this card that uses the information from the hub to provide a graphical representation of the zigbee network of your Wiser devices.
 
-Add via the Add Card action in Lovelace. Note: Smartplugs do not expose this information so even though they may daisy chain, they will always look like they are connected directly to the hub.
-
-![Zigbee Card](docs/zigbee-card.PNG)
+Add via the Add Card action in Lovelace. Note: Smartplugs do not expose their zigbee signal info or their parent information so even though they may daisy chain, they will always look like they are connected directly to the hub.
 
 ***NOTE:*** If you use YAML mode for your Lovelace Dashboards, you will need to add the resource entry manually as below:
 
@@ -36,3 +34,10 @@ Add via the Add Card action in Lovelace. Note: Smartplugs do not expose this inf
     - url: /wiser/wiser-zigbee-card.js
       type: module
 ```
+
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/8b5fedd7-2f5f-4ebb-aa8b-4f49e5751830)
+
+
+Video of functionality
+
+![zigbee_card_v2_demo](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/411540f2-70d7-42c8-a839-bb8badd57ae0)
