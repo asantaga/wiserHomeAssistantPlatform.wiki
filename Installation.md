@@ -1,3 +1,7 @@
+## Minimum Requirements
+
+Requires a minimum of HA 2023.2 and therefore Python 3.10.
+
 ## Via HACS
 
 We highly recommend using [HACS Home Assistant Community Store](https://github.com/hacs), for more information on how to install HACS please see their documentation website at [https://hacs.xyz/](https://hacs.xyz/)
