@@ -7,6 +7,9 @@ This repository contains a Home Assistant integration for the awesome Drayton Wi
 
 It also supports some European versions of the Wiser Hub under the Schneider Electric brand, including support for lights and blinds.
 
+## Functionality
+See the [full functionality page](Functionality)
+
 ## Issues and Questions
 
 As you can see, we are always busy adding new functions, fixing bugs and trying to make this a robust, simple and intuitive integration.  We do a lot of testing on new releases but it is very hard to test all the possible setups out there.
