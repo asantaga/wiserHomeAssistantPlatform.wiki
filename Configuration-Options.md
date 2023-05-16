@@ -4,7 +4,7 @@ Select the configure link from the integrations page.  This will then show the c
 
 ### Main Parameters
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3e4754e3-1c33-453e-b92f-dca41707b4bf)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/107e22d0-f1c3-4b6d-a585-5f2b164e8dc2)
 
 
 `IP Address` here you can change the IP address or use a hostname of the hub connection.
