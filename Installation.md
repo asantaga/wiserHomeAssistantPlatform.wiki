@@ -1,8 +1,8 @@
-## Code Installation
+## Via HACS
 
 We highly recommend using [HACS Home Assistant Community Store](https://github.com/hacs), for more information on how to install HACS please see their documentation website at [https://hacs.xyz/](https://hacs.xyz/)
 
-## Manual Code Installation
+## Manual Installation
 
 This method is best used when you want to play with the "latest and greatest" from the repository. The github repository contains two primary branches, **master** and **dev**. Master is the latest released version (and the most stable branch), whereas **dev** is the branch that we're currently working on.
 
@@ -20,3 +20,32 @@ This method is best used when you want to play with the "latest and greatest" fr
 4. Create a `custom_components` directory (if it does not already exist) within your Home Assistant config directory
 
 5. Within the wiserHomeAssistantPlatform/custom_components directory copy the `wiser` folder to your HA installations `custom components` directory, so that you have custom_components/wiser directory with the files in.
+
+## Initial Configuration
+
+Once you have installed the integration and restarted Home Assistant, your hub should be automatically discovered.  In this case, select the configure option from the discovered device.
+
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/93767eb3-e7f4-4fd9-8dbc-62e417f7f7f0)
+
+
+If your hub is not automatically discovered, then select to add a new integration and find Drayton Wiser Integration for Home Assistant
+
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/cba142d0-8dfb-4199-ad87-a73ee3ae4dc9)
+
+You will then be presented with the setup screen below
+
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/6ba1c7e1-d728-4fdf-8a99-81d4de1c0a47)
+
+
+In the case of a discovered device, the IP address of your Wiser Hub will be prepopulated.  If adding via Add Integration, you will need to supply this.
+
+You will also need your Wiser Hub's secret key.  Follow the below instructions to obtain this.
+
+### Find your Wiser Hub Secret key
+
+Reference `https://it.knightnet.org.uk/kb/nr-qa/drayton-wiser-heating-control/#controlling-the-system`
+
+1. On your hub, press the setup button and the led should flash green.
+2. Use your phone or tablet and connect to the wifi SSID (that you should now see available) that is Wiserxx_xxxxxx
+3. Once connected to this wifi network, open your browser and go to `http://192.168.8.1/secret`
+4. You can then copy your key to an email to send to another device or copy and paste into the HA config if setting up integration via your phone/tablet.
