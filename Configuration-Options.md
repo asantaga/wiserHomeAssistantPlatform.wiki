@@ -1,10 +1,10 @@
-### Configuration Options
+## Configuration Options
 
 Select the configure link from the integrations page.  This will then show the config screen - now configure it appropriately.
 
 ![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3c215b26-0a0c-4f9e-9bfa-fbccafafb95d)
 
-## Main Parameters
+### Main Parameters
 
 ![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/e19f8d80-a419-4c68-a0b4-f84dea373b75)
 
@@ -31,7 +31,7 @@ Select the configure link from the integrations page.  This will then show the c
 - Scheduled - the current scheduled temperature
 - Minimum - the hub minimum temp which is 5C
 
-## Automation Parameters
+### Automation Parameters
 
 ![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/f209d33e-efe0-4c3f-a22f-18387e17cec0)
 
