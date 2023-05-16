@@ -34,6 +34,8 @@ Once you have installed the integration and restarted Home Assistant, your hub s
 
 If your hub is not automatically discovered, then select to add a new integration and find Drayton Wiser Integration for Home Assistant
 
+**NOTE:** If after you have installed the integration via HACs, it does not show up in the list, do a SHIFT-F5 refresh on your browser.
+
 ![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/c25f2b17-801e-4a86-b501-92b964315acc)
 
 You will then be presented with the setup screen below
