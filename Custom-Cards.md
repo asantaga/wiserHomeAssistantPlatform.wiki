@@ -21,3 +21,18 @@ Instead of lots of words about how to use this card, we thought best to do a sho
 [**Link to Overview Video**](https://www.loom.com/share/6c85291deee94d709f36515be8fc1763)
 
 We hope you enjoy it and find it useful in managing your Wiser environment via HA.
+
+## Zigbee Network Card
+
+A common problem with the Wiser system is signal reception issues of your devices and help with the best placement for Smartplugs to act as signal repeaters in larger houses.  As such, we came up with this card that uses the information from the hub to provide a graphical representation of the zigbee network of your Wiser devices.
+
+Add via the Add Card action in Lovelace. Note: Smartplugs do not expose this information so even though they may daisy chain, they will always look like they are connected directly to the hub.
+
+![Zigbee Card](docs/zigbee-card.PNG)
+
+***NOTE:*** If you use YAML mode for your Lovelace Dashboards, you will need to add the resource entry manually as below:
+
+```yaml
+    - url: /wiser/wiser-zigbee-card.js
+      type: module
+```
