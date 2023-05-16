@@ -23,3 +23,16 @@ Questions & Help -
 
 ## Community
 I've been totally amazed at the community which has sprung up using, supporting and contributing to this component.  The [recipes](Recipes) page contains some community contributed ideas / YAML files for Home Assistant.
+
+## Contributors
+
+Special thanks to all the contributors to this project.  Special shout to:
+
+- @msp1974     : V3, Animated graphics showing which rooms are being heated, Display Presets, support boost (PR38), Async Mode rewrite and loads more! Mark is now part of the core team helping me out whilst I deal with screaming babies wanting food :-)
+- @angrycamel  : Home/Away Sensor
+- @jchasey     : Doc changes and support for custom component updater
+- @sjtbham     : Debugging
+- @djbanks     : Home/Away switch (v 1.31)
+- @nofuse       : Constantly helping people out on the community thread
+
+And many many more.
