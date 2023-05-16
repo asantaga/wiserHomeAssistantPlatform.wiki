@@ -22,4 +22,4 @@ Questions & Help -
 [https://community.home-assistant.io/t/drayton-wiser-home-assistant-integration/80965](https://community.home-assistant.io/t/drayton-wiser-home-assistant-integration/80965)
 
 ## Community
-I've been totally amazed at the community which has sprung up using, supporting and contributing to this component.  The [recipes](https://github.com/asantaga/wiserHomeAssistantPlatform/wiki/Recipes) page contains some community contributed ideas / YAML files for Home Assistant.
+I've been totally amazed at the community which has sprung up using, supporting and contributing to this component.  The [recipes](Recipes) page contains some community contributed ideas / YAML files for Home Assistant.
