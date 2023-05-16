@@ -7,6 +7,19 @@ This repository contains a Home Assistant integration for the awesome Drayton Wi
 
 It also supports some European versions of the Wiser Hub under the Schneider Electric brand, including support for lights and blinds.
 
-## Contents
+## Issues and Questions
 
-WORK IN PROGRESS
+As you can see, we are always busy adding new functions, fixing bugs and trying to make this a robust, simple and intuitive integration.  We do a lot of testing on new releases but it is very hard to test all the possible setups out there.
+
+If you find an issue or have a how do I question, please feel free to raise a github issue on our repo or post your query to our very active HA Community page.
+
+NOTE: It can really help diagnose an issue to be provided with an output from your hub to run in our mock hub server.  You can download an anonomised diagnostic file by following the instructions [here](#providing-your-hub-output-as-a-json-file).
+
+Issues -
+[https://github.com/asantaga/wiserHomeAssistantPlatform/issues](https://github.com/asantaga/wiserHomeAssistantPlatform/issues)
+
+Questions & Help -
+[https://community.home-assistant.io/t/drayton-wiser-home-assistant-integration/80965](https://community.home-assistant.io/t/drayton-wiser-home-assistant-integration/80965)
+
+## Community
+I've been totally amazed at the community which has sprung up using, supporting and contributing to this component.  The [recipes](Recipes.md) page contains some community contributed ideas / YAML files for Home Assistant.
