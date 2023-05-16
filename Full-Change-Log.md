@@ -1,5 +1,6 @@
 - 3.3.6
   - Improved Zigbee Network card
+
 - 3.3.5
   - Fix for eroneous current temp if lost signal with TRV - issue [#369](https://github.com/asantaga/wiserHomeAssistantPlatform/issues/369)
   - Reduced log error level for failed update form hub to warning
