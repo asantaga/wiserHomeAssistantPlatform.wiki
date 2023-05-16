@@ -1,5 +1,3 @@
-## Configuration Options
-
 Select the configure link from the integrations page.  This will then show the config screen - now configure it appropriately.
 
 ![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3c215b26-0a0c-4f9e-9bfa-fbccafafb95d)
