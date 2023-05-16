@@ -1,13 +1,12 @@
 The Wiser integration for Home Assistant contains a huge amount of functionality.  Below are the main features.
 
+### General
 - Support for [Home Assistant Component Store](https://community.home-assistant.io/t/custom-component-hacs/121727)
-
 - Support for hub discovery and UI config.  No YAML editing.
-
 - Support for multiple hubs
 - Support for Wiser Hub, iTRVs, Roomstats, Heating Actuators, SmartPlugs, Lights and Blinds
 
-- **Hub (System) Device**
+### Hub (System) Device
   - Various switches to control hub settings (Away Mode, Comfort Mode, Daylight Saving, Eco Mode, Valve Protection)
   - Button to boost all rooms (time and temp in config)
   - Button to cancel all overrides
@@ -17,7 +16,7 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
   - Many attributes available
   - Heating Operation Mode sensor has attributes to monitor update status
 
-- **Climate Devices**
+### Climate Devices
   - Climate entities for each Room
   - Supports iTRVs, Roomstats and Heating Actuators (for electric heating)
   - Animated icons for the Rooms to let you know which rooms are actually being heated (credit @msp1974)
@@ -31,7 +30,7 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
   - Many attributes available
   - Fires wiser_room_heating_status_changed event when room starts or stops heating
 
-- **Hot Water**
+### Hot Water
   - Sensor to show if hot water is on or off
   - Sensor to show operation mode (Auto, Manual, Boost, Override etc)
   - Selector to set hot water mode (Auto, Manual)
@@ -39,7 +38,7 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
   - Button to override hot water
   - Button to cancel hot water overrides
 
-- **iTRV, Roomstat, Heating Actuator, UnderFloorHeating, Smart Plug, Lights & Shutter Devices**
+### iTRV, Roomstat, Heating Actuator, UnderFloorHeating, Smart Plug, Lights & Shutter Devices
   - Devices for the HeatHub, each iTRV, Roomstat, Heating Actuator, Under Floor Heating Controller, Smart Plug, Light & Shutter
   - Switches for Device Lock and Identify
   - Sensor for battery (if device is battery powered)
@@ -48,10 +47,10 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
   - Selector to set mode (Auto, Manual) for Smart Plug
   - Many attributes available
 
-- **Moments**
+### Moments
   - Buttons to activate Moments configured in the Wiser App
 
-- **Services**
+### Services
   - Supports standard services for entity types
     - i.e. climate.set_temperature, climate.set_preset, climate.set_hvac_mode, button.press, select.option, switch.turn_on, light.turn_on, cover.set_position etc
   - The following custom services are available for use with automation
@@ -62,9 +61,9 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
 
     More information on using all the services available to this integration can be found [here](https://github.com/asantaga/wiserHomeAssistantPlatform/blob/master/docs/services.md)
 
-- **Events & Triggers**
+### Events & Triggers
   - A wiser_event event name with a type of boosted, started_heating and stopped_heating.  See [Events & Triggers](#events--triggers)
 
-- **Lovelace UI Cards**
+### Lovelace UI Cards
   - Schedule Card to add, edit, delete and rename schedules
   - Zigbee Network Card to display your Wiser zigbee network connectivity
