@@ -4,19 +4,19 @@ Thank you to all who have contributed.  Please feel free to send us any more you
 
 
 
-# Contents
+## Contents
 
-## Sensors
+### Sensors
 
 * [Collection of sensors by @phixion](https://github.com/asantaga/wiserHomeAssistantPlatform/tree/dev/recipes/collection_of_sensors.md)
 
 
-## Cards
+### Cards
 
 * [Custom Lovelace Card by @phixion](https://github.com/asantaga/wiserHomeAssistantPlatform/tree/dev/recipes/custom_lovelace_card.md)
 * [Renaming history graphs by @DrJohnT & @msp1974](https://github.com/asantaga/wiserHomeAssistantPlatform/tree/dev/recipes/renaming_history_graphs.md)
 
-## Automations
+### Automations
 
 * [Interacting with custom schedules using the Lovelace UI by @nofuse](https://github.com/asantaga/wiserHomeAssistantPlatform/tree/dev/recipes/interacting_with_custom_schedules.md)
 * [Linking 3rd party TRVs/sensors to Wiser heating by @carloneb](https://github.com/asantaga/wiserHomeAssistantPlatform/tree/dev/recipes/linking_3rd_party_sensors_to_wiser_heating.md)
