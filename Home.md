@@ -11,7 +11,7 @@ It also supports some European versions of the Wiser Hub under the Schneider Ele
 See the [installation page](Installation)
 
 ## Functionality
-See the [functionality page](Functionality)
+See the [functionality page](Functionality) and [screenshots page](Screenshots)
 
 ## Issues and Questions
 
