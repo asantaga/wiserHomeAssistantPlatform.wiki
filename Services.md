@@ -31,9 +31,9 @@ Please feel free to correct any errors or omissions by posting a PR to our Githu
 
 &nbsp;
 
-# Wiser Custom Services
+## Wiser Custom Services
 
-## Boost Heating
+### Boost Heating
 
 **Service Name**: wiser.boost_heating
 
@@ -65,7 +65,7 @@ There are 2 options for this service (both require a duration value):
 
 ---
 
-## Boost Hot Water
+### Boost Hot Water
 
 **Service Name**: wiser.boost_hotwater
 
@@ -92,7 +92,7 @@ Turn the hotwater on for a specified amount of time.  This overrides the schedul
 
 ---
 
-## Set Device Mode
+### Set Device Mode
 
 **Service Name**: wiser.set_device_mode
 
@@ -109,7 +109,7 @@ data:
 
 ---
 
-## Save Schedule to File
+### Save Schedule to File
 
 **Service Name**: wiser.get_schedule
 
@@ -162,7 +162,7 @@ Output the schedule from the wiser hub into a yaml formatted file.  This can the
 
 ---
 
-## Set Schedule from File
+### Set Schedule from File
 
 **Service Name**: wiser.set_schedule
 
@@ -204,7 +204,7 @@ Load a schedule into the wiser hub from a yaml formatted file.  This can be used
 
 ---
 
-## Set Schedule From String
+### Set Schedule From String
 
 **Service Name**: wiser.set_schedule_from_string
 
@@ -257,7 +257,7 @@ data:
       State: 'Off'
 ```
 
-## Copy Schedule
+### Copy Schedule
 
 **Service Name**: wiser.copy_schedule
 
@@ -289,7 +289,7 @@ data:
 
 ---
 
-## Assign Schedule
+### Assign Schedule
 
 **Service Name**: wiser.assign_schedule
 
@@ -299,7 +299,7 @@ data:
 
 **To Entity**: Any climate entity or any mode select entity for smartplugs, hot water, lights or shutters
 
-### NOTES
+**NOTES**
 
 1. The wiser hub can have the same schedule assigned to multiple rooms/smart plugs/lights/shutters etc.
 
@@ -333,7 +333,7 @@ data:
 
 ---
 
-## Set Opentherm Parameter
+### Set Opentherm Parameter
 
 **Service Name**: wiser.set_opentherm_parameter
 
@@ -345,16 +345,16 @@ data:
 
 **Hub**: Optional if you have multiple hubs in your setup.  Select the hub to send the command to
 
-### NOTES
+**NOTES**
 
 1. Not all parameters can be changed and you will get an error if this is the case.
 2. It is not known how these parameters effect the working of the hub.  Use at your own risk.
 
-# HA Built In Services
+## HA Built In Services
 
 Many of the built in services for entity types are supported by this integration.  Below is a list of them.
 
-## Climate Services
+### Climate Services
 
 - All services related to setting HVAC mode, preset mode, target temperature etc.
 - Entity target should be a wiser climate entity
@@ -367,7 +367,7 @@ climate.set_temperature
 climate.turn_on / climate.turn_off
 ```
 
-## Switch Services
+### Switch Services
 
 - All services related to turning a switch on or off.
 - Entity target should be a wiser switch
@@ -378,7 +378,7 @@ switch.turn_off
 switch.toggle
 ```
 
-## Select Services
+### Select Services
 
 - All services related to setting an option in any of the dropdown select lists for changing modes for hot water, smart plugs, lights and shutters (EU hubs only)
 - Entity target should be a wiser select entity for mode
@@ -388,7 +388,7 @@ switch.toggle
 select.select_option
 ```
 
-## Button Services
+### Button Services
 
 - All services related to pushing a button to boost heating or hot water and cancel any overrides.
 - Entity target should be a wiser button
@@ -397,7 +397,7 @@ select.select_option
 button.press
 ```
 
-## Light Services (EU hub only)
+### Light Services (EU hub only)
 
 - All services related to controlling a light (either dimmable or non dimmable)
 - Entity target should be a wiser light
@@ -409,7 +409,7 @@ light.turn_off
 light.toggle
 ```
 
-## Cover Services (EU hub only)
+### Cover Services (EU hub only)
 
 - All services related to controlling a blind type cover device
 - Entity target should be a wiser cover
