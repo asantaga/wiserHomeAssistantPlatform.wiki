@@ -13,7 +13,7 @@ As you can see, we are always busy adding new functions, fixing bugs and trying 
 
 If you find an issue or have a how do I question, please feel free to raise a github issue on our repo or post your query to our very active HA Community page.
 
-NOTE: It can really help diagnose an issue to be provided with an output from your hub to run in our mock hub server.  You can download an anonomised diagnostic file by following the instructions [here](Diagnostic Output).
+NOTE: It can really help diagnose an issue to be provided with an output from your hub to run in our mock hub server.  You can download an anonomised diagnostic file by following the instructions [here](Diagnostic-Output).
 
 Issues -
 [https://github.com/asantaga/wiserHomeAssistantPlatform/issues](https://github.com/asantaga/wiserHomeAssistantPlatform/issues)
