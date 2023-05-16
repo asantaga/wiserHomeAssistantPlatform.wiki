@@ -38,7 +38,7 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
   - Button to override hot water
   - Button to cancel hot water overrides
 
-### iTRV, Roomstat, Heating Actuator, UnderFloorHeating, Smart Plug, Lights & Shutter Devices
+### Devices
   - Devices for the HeatHub, each iTRV, Roomstat, Heating Actuator, Under Floor Heating Controller, Smart Plug, Light & Shutter
   - Switches for Device Lock and Identify
   - Sensor for battery (if device is battery powered)
