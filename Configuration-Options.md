@@ -35,4 +35,4 @@ Select the configure link from the integrations page.  This will then show the c
 
 
 `Passive Mode` is to enable the inbuilt automation to mimic a passive TRV.  See passive mode page for further detail
-`Passive Mode Temperature Increments` See passive mode page for further detail
+`Passive Mode Temperature Increments` See [Inbuilt Automations](In-Built-Automations) for more info.
