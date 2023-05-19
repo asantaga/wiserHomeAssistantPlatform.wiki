@@ -1,3 +1,8 @@
+- 3.3.7
+  - Fix issue with zigbee card unable to save layout in stack card
+  - Updated libraries for schedule card to fix security vulnerabilities
+  - Fix colours missing on on/off schedule in schedule card
+
 - 3.3.6
   - Improved Zigbee Network card
 
