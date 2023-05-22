@@ -65,7 +65,7 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
   - Emulation of TRVs being passive - ie will heat room but not cause the boiler to fire themselves.  See automations section of this wiki.
 
 ### Events & Triggers
-  - A wiser_event event name with a type of boosted, started_heating and stopped_heating.  See [Events & Triggers](#events--triggers)
+  - A wiser_event event name with a type of boosted, started_heating and stopped_heating.  See [Events & Triggers](Events-&-Triggers)
 
 ### Lovelace UI Cards
   - Schedule Card to add, edit, delete and rename schedules
