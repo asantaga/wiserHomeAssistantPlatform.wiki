@@ -59,7 +59,7 @@ The Wiser integration for Home Assistant contains a huge amount of functionality
     - Service `get_schedule/set_schedule/copy_schedule/assign_schedule`: Provides ability to get/set/copy/assign schedules for rooms, hotwater, lights and shutters
     - Service `set_device_mode`: Provides ability to set the mode of a specific smartplug, hot water, light or shutter. It can be set to either `manual` or `auto` , the latter means it follows any schedule set.
 
-    More information on using all the services available to this integration can be found [here](https://github.com/asantaga/wiserHomeAssistantPlatform/blob/master/docs/services.md)
+    More information on using all the services available to this integration can be found [here](Services)
 
 ### Automations
   - Emulation of TRVs being passive - ie will heat room but not cause the boiler to fire themselves.  See automations section of this wiki.
