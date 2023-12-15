@@ -1,6 +1,6 @@
 ## Minimum Requirements
 
-Requires a minimum of HA 2023.2 and therefore Python 3.10.
+V3.4 and above requires a minimum of HA 2023.11 and therefore Python 3.11.
 
 ## Via HACS
 
