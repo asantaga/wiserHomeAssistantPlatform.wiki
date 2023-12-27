@@ -1,6 +1,8 @@
 ## Minimum Requirements
 
-V3.4 and above requires a minimum of HA 2023.11 and therefore Python 3.11.
+V3.4 and above requires a minimum of HA 2023.12 and therefore Python 3.11.
+
+Ensure you have setup your Wiser system via the app before trying to set up this integration.  New devices can be added afterwards but you should have a basic hub setup before you use this.
 
 ## Via HACS
 
