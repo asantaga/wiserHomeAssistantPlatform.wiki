@@ -38,8 +38,8 @@ card_mod:
           --passive-mode-text-color: var(--action-color);
 
           {# DO NOT MODIFY BELOW HERE #}
-          --state-climate-heat-color: var(--climate-heat-color, --deep-orange-color);
           --state-climate-auto-color: var(--climate-auto-color, --green-color);
+          --state-climate-heat-color: var(--climate-heat-color, --deep-orange-color);
         }
       $:
         .: |
