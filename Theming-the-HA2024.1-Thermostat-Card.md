@@ -22,10 +22,21 @@ There are a number of variables that can be set at the top, an only these need m
 * **--extra-info-text** - extra text you can add after the temp range label.  This can be fixed text ie Passive Mode or a template value of an attribute as in the code below.
 * **--extra-info-text-color** - the color of the extra text (--action-color will keep same as glow)
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/22a44ba6-c039-40e3-a133-9d109ba6ce83)
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/e1cf7b9c-5411-4979-80ac-f544f7b0d1df)
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/7678c01e-9cc6-4727-b9cc-9bff66222e31)
 
+**Things to Note**
+
+In some themes, the grey part of the slider maybe inconsistant with none themed (this theme) cards.  In order to correct this, place the following entries in the theme you are using and play with the values until you are satisfied.
+
+```
+custom-theme-control-circular-slider-high-color: var(--primary-background-color)
+custom-theme-control-circular-slider-high-color-opacity: 0.75
+custom-theme-slider-high-stroke-width: 24px
+```
+
+**Images of Themed Card**
+
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/f5894653-0e3a-4178-a0e6-1cf3fcccb951)
+![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/f12d49bb-c3e0-4e8f-88c2-12821cdc1406)
 
 ```
 Custom Thermostat Theme:
