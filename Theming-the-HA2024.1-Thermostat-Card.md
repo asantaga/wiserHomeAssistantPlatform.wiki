@@ -40,7 +40,9 @@ Custom Thermostat Theme:
     slider-color: var(--disabled-color)
     slider-opacity: var(--slider-theme-opacity)
     slider-passive-range-opacity: 1
-    slider-theme-opacity: var(--light-disabled-opacity)
+    modes:
+        light: {slider-theme-opacity: 0.3}
+        dark: {slider-theme-opacity: 0.5}
     card-mod-theme: Custom Thermostat Theme
     card-mod-card-yaml: |
         ha-state-control-climate-temperature:
@@ -71,7 +73,7 @@ Custom Thermostat Theme:
                 ha-control-circular-slider $: |
                     :host {
                         {# Set the slider colours #}
-                        --control-circular-slider-high-color: var(--disabled-color) !important;
+                        --control-circular-slider-high-color: var(--custom-theme-control-circular-slider-high-colord, var(--disabled-color)) !important;
                         --control-circular-slider-low-color: var(--slider-color) !important;
                         --control-circular-slider-background: var(--slider-color) !important;
                         --control-circular-slider-background-opacity: var(--slider-opacity) !important;
@@ -80,9 +82,26 @@ Custom Thermostat Theme:
                             --action-color: var(--radial-glow-color) !important;
                         {%- endif -%}
                     }
-                    .high {
-                        opacity: var(--slider-theme-opacity) !important;
+                    .arc.arc-clear {
+                        stroke-width: var(--custom-theme-slider-high-stroke-width, 25px);
                     }
-        
+                    path.arc.arc-colored.high {
+                        stroke-width: 25px;
+                        opacity: var(--custom-theme-control-circular-slider-high-color-opacity, var(--slider-theme-opacity)) !important;
+                    }
+                    .current {
+                        stroke: color-mix(in srgb,var(--slider-color),#000 50%) !important;
+                    }
+                    .arc-current {
+                        opacity: 0.5 !important;
+                        stroke: var(--primary-text-color) !important;
+                    }
+                    .arc.arc-active.high {
+                        opacity: 0 !important;
+                    }
+                    .target-border.high, .target-border.low {
+                        stroke: var(--slider-color) !important;
+                        opacity: 1 !important;
+                    }
 
 ```
