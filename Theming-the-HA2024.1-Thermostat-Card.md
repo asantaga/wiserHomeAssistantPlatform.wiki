@@ -84,7 +84,7 @@ Custom Thermostat Theme:
                 ha-control-circular-slider $: |
                     :host {
                         {# Set the slider colours #}
-                        --control-circular-slider-high-color: var(--custom-theme-control-circular-slider-high-colord, var(--disabled-color)) !important;
+                        --control-circular-slider-high-color: var(--custom-theme-control-circular-slider-high-color, var(--disabled-color)) !important;
                         --control-circular-slider-low-color: var(--slider-color) !important;
                         --control-circular-slider-background: var(--slider-color) !important;
                         --control-circular-slider-background-opacity: var(--slider-opacity) !important;
