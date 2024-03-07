@@ -22,38 +22,17 @@ When you enable passive mode for a room, the thermostat card will change to have
 
 There are 2 modes of operation:
 
-1. HVAC Auto - In Auto mode, the passive mode will allow setting of the lower temp (which will cause the boiler to fire if the room temp goes below this lower setting), however, the upper temp settign is driven by the rooms schedule.  If you try to change this via the thermostat card, it will revert within a couple of seconds to the scheduled temp setting.
+1. HVAC Auto - In Auto mode, the passive mode will allow setting of the lower temp (which will cause the boiler to fire if the room temp goes below this lower setting), however, the upper temp setting is driven by the rooms schedule.  If you try to change this via the thermostat card, it will revert within a couple of seconds to the scheduled temp setting.
 
 2. HVAC Heat - Also known as manual mode in the Wiser app.  This allows manual setting of the lower and upper temperatures for that room for which passive mode will manage.  These values are stored and will revert if you take the room out and then back into passive mode.  The lower temperature setting is common to both HVAC modes.
 
-### Colour of Thermostat Card
+### Preset Modes in Passive Mode
 
-Due to the way passive mode works, to be as compatible as possible with other integrations (especially assistants like Alexa, Google Home, Homekit etc), when in passive mode, the colour of the thermostat card icons and slider represent the HVAC mode with the designation on the heating status as Idle - Passive or Heating - Passive and the fact that the slider is a range instead of a single target.  If you wish for the card to show different colours when in passive mode, you can achieve this using card-mod.  The below example shows how to do this and make the card light green when in Auto-Passive and light orange when in Heat-Passive.  You can obviously change this to whatever colours you prefer.
-
-```yaml
-type: thermostat
-entity: climate.wiser_office
-card_mod:
-  style: |-
-    {%- if state_attr(config.entity, 'is_passive') -%}
-      ha-card {
-        --state-climate-heat-color: var(--amber-color);
-        --state-climate-auto-color: var(--light-green-color);
-      }
-    {%- endif -%}
-```
-
-Some example pictures of the thermostat card
-
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/d327f2f7-665c-4a81-8fe5-75fcff993d44)
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/697ccb92-e7ee-445e-91b7-10208b3b583d)
-
-And a short video of it in use
-
-![passive_mode_demo](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3e508d89-35c8-4374-aaa4-c8da200ea42e)
+It should be noted that the Advance Schedule preset is incompatible with passive mode and is therefore not available for rooms in this mode. All other presets remain the same.
 
 
-### Hot Water Climate
+
+## Hot Water Climate
 
 This automation allows the use of a climate entity in HA to control your hot water heating using an external (ie non Wiser) thermostat on your hot water tank.  Thanks to @markchalloner for this.
 
