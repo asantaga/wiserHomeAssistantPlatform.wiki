@@ -57,4 +57,4 @@ And a short video of it in use
 
 This automation allows the use of a climate entity in HA to control your hot water heating using an external (ie non Wiser) thermostat on your hot water tank.  Thanks to @markchalloner for this.
 
-Explanaition of the config options can be seen here
+Explanaition of the config options can be seen [here](https://github.com/asantaga/wiserHomeAssistantPlatform/wiki/Configuration-Options#hot-water-climate-parameters)
