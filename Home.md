@@ -40,5 +40,6 @@ Special thanks to all the contributors to this project.  Special shout to:
 - @sjtbham     : Debugging
 - @djbanks     : Home/Away switch (v 1.31)
 - @nofuse       : Constantly helping people out on the community thread
+- @markchalloner: Hot water climate entity (v3.4.6)
 
 And many many more.
