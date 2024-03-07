@@ -51,3 +51,10 @@ Some example pictures of the thermostat card
 And a short video of it in use
 
 ![passive_mode_demo](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/3e508d89-35c8-4374-aaa4-c8da200ea42e)
+
+
+### Hot Water Climate
+
+This automation allows the use of a climate entity in HA to control your hot water heating using an external (ie non Wiser) thermostat on your hot water tank.  Thanks to @markchalloner for this.
+
+Explanaition of the config options can be seen here
