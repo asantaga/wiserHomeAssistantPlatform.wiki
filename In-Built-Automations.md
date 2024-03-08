@@ -1,4 +1,4 @@
-Currently there is only a single in built automation but more may come in the future.
+Currently there are 2 in built automations (Passive mode and Hotwater Climate) but more may come in the future.
 
 ## Passive Mode
 
