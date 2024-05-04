@@ -295,7 +295,7 @@ data:
 
 **Entity**: Any climate entity or any mode select entity for smartplugs, hot water, lights or shutters
 
-**Schedule ID**: An id of a suitable schedule type for the To Entity.  The schedule ID can be found on the attributes of an Entity.  Setting a schedule Id of 0, will unasign th schedule from that entity.
+**Schedule ID**: An id of a suitable schedule type for the To Entity.  The schedule ID can be found on the attributes of an Entity.
 
 **To Entity**: Any climate entity or any mode select entity for smartplugs, hot water, lights or shutters
 
@@ -317,7 +317,7 @@ data:
 
     - If you have more than one hub, the schedule ID/'from' Entity' and To Entity must be from the same hub.
 
-3. To unassign a schedule from a room or device, assign a schedule id of 0 to it.  If the room/device does not hav a schedule, an error will be raised in the logs saying as such.
+3. To unassign a schedule from a room or device, assign a schedule id of 0 to it.  If the room/device does not have a schedule, an error will be raised in the logs saying as such.  This feature is only available in v3.4.7 and above.
 
 ```yaml
 service: wiser.assign_schedule
