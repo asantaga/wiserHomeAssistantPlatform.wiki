@@ -34,6 +34,38 @@ It should be noted that the Advance Schedule preset is incompatible with passive
 
 ## Hot Water Climate
 
-This automation allows the use of a climate entity in HA to control your hot water heating using an external (ie non Wiser) thermostat on your hot water tank.  Thanks to @markchalloner for this.
+This automation allows the use of a climate entity in HA to control your hot water heating using an external (ie non Wiser) thermostat on your hot water tank.  Much kudos to @markchalloner for his initial work on this.
+
+The basic premise of the Hot Water Climate automation is to control the on/off of the HW boiler control based on the current temperature of the water, measured by a sensor (defined in the config).
+
+There are 3 operating modes of Auto, Heat and Boost (which are explained below) and each of these modes can be set to run in a Continuous (keep heating the hotwater until the end of the on period) or Once (heat to the target temperature and then end) cycle.
+
+In the Continuous cycle mode, it will stop heating the water when it reaches the target high temperature and not start again until the water temperature is below the traget low temperature.  This can be defined by you, is common across all operating modes and is akin to how many of the commercial solutions work.
+
+When this automation is enabled, a few things happen.
+1. A climate entity is created to control the hot water operation mode, target high and low temperatures etc.  Unlike the previous incarnation of this automation, this is now a range and the high and low targets will survive HA restarts.
+2. A manual heat switch is created (see below Heat mode for explanaition)
+3. The toggle hot water button is disabled as it does not make sense in this automation mode
+
+### Auto Mode
+In auto mode, the hot water continues to follow the schedule and will only heat the water when the schedule is set to On.  The water will heat up to the target temp (high), then stop heating until the water temperature is below the target temp (low).
+
+If Auto mode is set to Continuous, it will start heating again and continue this cycle until the schedule becomes off.
+If Auto mode is set to Once, it will not heat the water again until the next On schedule event (the schedule must go to off for this reset).
+
+### Heat Mode
+In heat mode (aka manual mode), the hot water heat cycle can be enabled/disabled using the Manual Heat switch and it will heat to the target temperature (high), then stop heating until the water temperature is below the target temp (low).
+
+If Heat Mode is set to Continuous, it will start heating again and continue this cycle until the Manual Heat switch is set to off.
+If Heat Mode is set to Once, the Manual Heat switch will have been turned off when it first reached the target temp (high).
+
+### Boost
+In the case of the hot water, boost is an override that will force heating of the hot water.  It can be set for periods of 30m, 1h, 2h or 3h and will operate in the following way.
+
+Like all other modes, the hot water will heat until it reaches the target temp (high) and then stop heating until the temperature drops below the target temp (low).
+
+If Boost is set to Continuous, it will start heating again and continue this cycle until the end of the boost time, where it will revert to Auto or Heat mode depending on what was previously set.
+If Boost is set to Once, the boost will have ended when the target temp high was originally reached.
+
 
 Explanaition of the config options can be seen [here](https://github.com/asantaga/wiserHomeAssistantPlatform/wiki/Configuration-Options#hot-water-climate-parameters)
