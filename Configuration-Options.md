@@ -1,6 +1,6 @@
 Select the configure link from the integrations page.  This will then show the config screen - now configure it appropriately.
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/b0c0ecb7-3fa8-42cb-a54a-222aaa0d0555)
+![image](https://github.com/user-attachments/assets/575c0ee1-b597-44db-8fba-d15e91242cc4)
 
 
 ### Main Parameters
@@ -33,31 +33,26 @@ Select the configure link from the integrations page.  This will then show the c
 - Scheduled - the current scheduled temperature
 - Minimum - the hub minimum temp which is 5C
 
-### Hot Water Climate Parameters
-
-This is a type of integration automation that allows you to use an external temperature sensor on your hotwater tank to control the Wiser hot water heating.
-
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/69c2bd96-a3ac-4500-9547-5edf40bd6185)
-
-
-`Enable The Climate Entity` here you enable this entity which is disabled by default for users who may not have a hot water compatible hub or are upgrading.
-
-`Hot Water Auto Mode` modifies the way the Auto (Scheduled) mode works. There are 2 options:
-
-- Normal - the functionality is the same as a traditional hot water cylinder thermostat and the Wiser app room heating. During an On schedule the hot water will heat to the target temperature whenever it drops below that target
-- Once - the hot water will heat to the target temperature once during an On schedule and remain in Idle for the remainder even if the temperature drops below the target
-
-`Hot Water Heat Mode` modifies the way the Heat (Manual) mode works. There are 2 options:
-
-- Normal - the functionality is the same as the Wiser app, the hot water can either be on (HEAT) or off (OFF). This has the effect that once the temperature reaches the target the hot water is turned off fully and is not turned on again automatically
-- Override - uses overrides to track Heat mode in Idle vs Off mode. This allows the hot water heating to be turned on and off but is somewhat incompatible with the Wiser app
-
-`Default Hot Water Target Temperature (°C)` is the temperature at which to turn off the hot water heating on a HA restart.
 
 ### Automation Parameters
 
-![image](https://github.com/asantaga/wiserHomeAssistantPlatform/assets/11211952/d408ff73-a901-417e-b8fe-8a780a7fc803)
+#### Passive Mode
+
+![image](https://github.com/user-attachments/assets/f2a1da19-4804-4e38-9a84-25cb497afd39)
 
 
 `Passive Mode` is to enable the inbuilt automation to mimic a passive TRV.  See passive mode page for further detail
 `Passive Mode Temperature Increments` See [Inbuilt Automations](In-Built-Automations) for more info.
+
+#### Hot Water Climate Control
+
+This is a type of integration automation that allows you to use an external temperature sensor on your hotwater tank to control the Wiser hot water heating.
+
+![image](https://github.com/user-attachments/assets/87df51b7-09ae-4141-a5f4-61b8ba45e8c0)
+
+
+`Enable The Climate Entity` here you enable this entity which is disabled by default for users who may not have a hot water compatible hub or are upgrading.
+
+`Hot Water Temperature Sensor` the sensor used to measure the current hot water temperature.
+
+`Hot Water Auto Mode`, `Hot Water Heat Mode` and `Hot Water Boost Mode` - see [Inbuilt Automations](In-Built-Automations) for an explanition of how each option operates
