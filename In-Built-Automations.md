@@ -38,6 +38,8 @@ This automation allows the use of a climate entity in HA to control your hot wat
 
 The basic premise of the Hot Water Climate automation is to control the on/off of the HW boiler control based on the current temperature of the water, measured by a sensor (defined in the config).
 
+As of v3.4.15 of the integration, an experimental working mode option is available.  See below for how this differs the functionality.
+
 There are 3 operating modes of Auto, Heat and Boost (which are explained below) and each of these modes can be set to run in a Continuous (keep heating the hotwater until the end of the on period) or Once (heat to the target temperature and then end) cycle.
 
 In the Continuous cycle mode, it will stop heating the water when it reaches the target high temperature and not start again until the water temperature is below the traget low temperature.  This can be defined by you, is common across all operating modes and is akin to how many of the commercial solutions work.
@@ -66,6 +68,14 @@ Like all other modes, the hot water will heat until it reaches the target temp (
 
 If Boost is set to Continuous, it will start heating again and continue this cycle until the end of the boost time, where it will revert to Auto or Heat mode depending on what was previously set.
 If Boost is set to Once, the boost will have ended when the target temp high was originally reached.
+
+### Experimental Working Mode
+The below describes the differences in this experimental mode.
+- In the experimental mode, the manual heat switch is not created.
+
+- In normal working mode, heat mode will only operate when the manual heat switch is active.  In this experimental mode, the manual heat switch is removed and heat mode will heat the hot water in cycles as per normal working mdoe (if in continuous cycle mode) or revert to off once temperature is reached (if in once mode).
+
+- In normal working mode, boost will take the hw climate out of off mode and into heat mode when boost is finished, and then operating as per the Heat mode settings.  In this experimental mode, if boost is called from Off, it will return to Off when finished.
 
 
 Explanaition of the config options can be seen [here](https://github.com/asantaga/wiserHomeAssistantPlatform/wiki/Configuration-Options#hot-water-climate-parameters)
